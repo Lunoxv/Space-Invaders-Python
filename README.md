@@ -17,12 +17,12 @@ You do not need a massive virtual environment setup.
 
 1.  **Clone the Source:**
     ```bash
-    git clone [https://github.com/your-username/space-invaders-turtle.git](https://github.com/your-username/space-invaders-turtle.git)
+    git clone [https://github.com/your-username/space-invaders-turtle.git](https://github.com/lunoxv/space-invaders-turtle.git)
     cd space-invaders-turtle
     ```
 2.  **Execute the Engine:**
     ```bash
-    python main.py
+    python game.py
     ```
 
 ## 🕹️ TACTICAL CONTROLS
